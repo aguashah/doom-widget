@@ -1,5 +1,7 @@
 # ☠ DOOM//TERM — DOOM on your desktop
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=doom)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![WebAssembly](https://img.shields.io/badge/engine-WebAssembly-654ff0?style=flat-square&logo=webassembly&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 The 1993 original, Episode 1 (*Knee-Deep in the Dead*), playable in a widget two columns wide. The engine is [doomgeneric](https://github.com/ozkl/doomgeneric) compiled to WebAssembly. A small in-memory file system in the widget feeds it the WAD and keeps your savegames. No server, no browser, no SDL. It runs on a virtual 35 Hz clock tied to the display refresh, so it never blocks the desktop.
